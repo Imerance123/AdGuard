@@ -1,0 +1,10 @@
+Core - 核心依赖
+torch>=2.0.0transformers>=4.45.0accelerate>=0.30.0
+Training - 训练相关
+trl>=0.29.0peft>=0.18.0bitsandbytes>=0.43.0datasets>=2.20.0
+Inference - 推理加速
+vllm>=0.10.0
+API & Demo - 接口与演示
+fastapi>=0.110.0uvicorn>=0.29.0gradio>=5.0.0python-multipart>=0.0.9
+Utils - 工具类
+pyyaml>=6.0tqdm>=4.66.0Pillow>=10.0.0
